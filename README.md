@@ -101,7 +101,7 @@ This is a proof-of-concept. Several improvements would strengthen the approach:
 
 ```bash
 # clone the repo
-git clone https://github.com/YOUR_USERNAME/patient-readmission-graph
+git clone https://github.com/Nikflix/patient_readmission_graph.ipynb
 cd patient-readmission-graph
 
 # install dependencies
